@@ -9,10 +9,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.5.39"
+    "axios": "^1.19.0",
+    "vue": "^3.5.39",
+    "vue-router": "^5.2.0"
   },
   "devDependencies": {
+    "@types/node": "^26.1.2",
     "@vitejs/plugin-vue": "^6.0.7",
-    "vite": "^8.1.1"
+    "typescript": "^7.0.2",
+    "vite": "^8.1.1",
+    "vue-tsc": "^3.3.9"
   }
 }

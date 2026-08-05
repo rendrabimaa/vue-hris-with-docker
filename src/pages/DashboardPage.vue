@@ -42,6 +42,11 @@
             <span class="stat-label">Kontrak Segera Habis</span>
           </div>
         </div>
+
+        <h2>Data Penggajian</h2>
+    
+        <!-- Panggil Komponen -->
+        <ImportSalaryModal @success="handleImportSuccess" />
       </div>
     </main>
   </div>
@@ -50,6 +55,12 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useAuth } from 'src/composable/useAuth'
+import ImportSalaryModal from 'src/components/ImportSalaryModal.vue'
+
+const handleImportSuccess = (data: any) => {
+  alert(`Import Berhasil! ${data.total_items} data gaji diproses.`)
+  // panggil function re-fetch tabel daftar batch / item gaji disini
+}
 
 const { user, logout } = useAuth()
 
